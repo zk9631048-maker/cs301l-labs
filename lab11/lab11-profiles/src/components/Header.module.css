@@ -1,0 +1,16 @@
+.header {
+  padding: 24px 16px;
+  text-align: center;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.title {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #475569;
+}
